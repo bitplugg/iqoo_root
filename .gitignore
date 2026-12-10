@@ -32,7 +32,8 @@ run*.txt
 # APKs are release artifacts, not source files
 *.apk
 *.aab
-
+# Python venv
+.venv
 # Private signing material and credentials
 *.jks
 *.keystore
